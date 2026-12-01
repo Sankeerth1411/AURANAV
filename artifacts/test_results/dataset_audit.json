@@ -1,0 +1,78 @@
+{
+  "dataset_yaml": "C:\\Users\\rsath\\YOLO(AURANAV)\\AURANAV\\data\\raw\\data.yaml",
+  "dataset_root": "C:\\Users\\rsath\\YOLO(AURANAV)\\AURANAV\\data\\raw",
+  "class_names": [
+    "bad road",
+    "bench",
+    "bicycle",
+    "bird",
+    "bollard",
+    "bus",
+    "car",
+    "cat",
+    "crosswalk",
+    "dog",
+    "down stairs",
+    "fence barrier",
+    "fire hydrant",
+    "motorcycle",
+    "parking meter",
+    "person",
+    "pole",
+    "pothole",
+    "scooter",
+    "stairs",
+    "stop sign",
+    "traffic cone",
+    "traffic light",
+    "trash bin",
+    "tree",
+    "truck",
+    "up stairs"
+  ],
+  "splits": {
+    "train": {
+      "images": 0,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "malformed_lines": 0,
+      "invalid_class_ids": 0,
+      "invalid_boxes": 0,
+      "class_counts": {},
+      "errors": [
+        "No images found for configured split: ../train/images"
+      ]
+    },
+    "val": {
+      "images": 0,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "malformed_lines": 0,
+      "invalid_class_ids": 0,
+      "invalid_boxes": 0,
+      "class_counts": {},
+      "errors": [
+        "No images found for configured split: ../valid/images"
+      ]
+    },
+    "test": {
+      "images": 0,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "malformed_lines": 0,
+      "invalid_class_ids": 0,
+      "invalid_boxes": 0,
+      "class_counts": {},
+      "errors": [
+        "No images found for configured split: ../test/images"
+      ]
+    }
+  },
+  "total_class_counts": {},
+  "cross_split_duplicate_groups": [],
+  "summary": {
+    "configured_splits_found": 3,
+    "cross_split_duplicate_groups": 0,
+    "annotation_errors": 0
+  }
+}

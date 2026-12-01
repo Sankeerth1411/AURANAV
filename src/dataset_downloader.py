@@ -117,7 +117,8 @@ class DatasetDownloader:
             # Download dataset
             dataset = project_obj.version(version).download(
                 format_type,
-                location=str(raw_dataset_path)
+                location=str(raw_dataset_path),
+                overwrite=True
             )
 
             dataset_path = Path(dataset.location)
